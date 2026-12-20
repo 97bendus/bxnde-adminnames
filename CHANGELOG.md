@@ -1,0 +1,24 @@
+# Changelog
+
+## [0.2.1] - 2026-12-20
+
+### Fixed
+- Pages can no longer stay empty when you switch between them very fast.
+- Small windows without a logo do not show the same icon twice in the header.
+
+## [0.2.0] - 2026-12-19
+
+### Added
+- Every player sees the IDs above the other players and above their own character. No permission is needed. Names and jobs are still only for staff.
+- `/idkapcsolo` opens a panel for the player: IDs on or off, own ID, distance and size.
+- New settings page "Player IDs": on or off for the server, command, defaults, largest distance, colour, through walls, and what the players may change.
+- Invisible staff are not shown to players.
+- New client exports: `OpenIdPanel`, `GetIdSettings`, `SetIdSettings`. New client event: `bxnde-adminnames:client:idsChanged`.
+
+## [0.1.0] - 2026-12-19
+
+### Added
+- First version. Staff see the ID, Discord name, job, gang and restaurant above the players.
+- `/names` switches the names on and off, `/namesconfig` opens the settings.
+- Permissions, colours, distance, size and Discord logs in the settings panel. 15 languages.
+- Needs bxnde-bridge 0.24.0 or newer.
