@@ -6,6 +6,10 @@
 - Pages can no longer stay empty when you switch between them very fast.
 - Small windows without a logo do not show the same icon twice in the header.
 
+### Files
+- `CHANGELOG.md`, `fxmanifest.lua`
+- `web/*`
+
 ## [0.2.0] - 2026-12-19
 
 ### Added
@@ -15,6 +19,15 @@
 - Invisible staff are not shown to players.
 - New client exports: `OpenIdPanel`, `GetIdSettings`, `SetIdSettings`. New client event: `bxnde-adminnames:client:idsChanged`.
 
+### Files
+- `CHANGELOG.md`, `README.md`, `fxmanifest.lua`
+- `client/modules/api.lua`, `client/modules/ids.lua` (new), `client/modules/nui.lua`, `client/modules/tags.lua`, `client/modules/toggle.lua`
+- `locales/*.json`
+- `server/modules/settings.lua`
+- `shared/defaults.lua`
+- `types/adminnames.lua`
+- `web/*`
+
 ## [0.1.0] - 2026-12-19
 
 ### Added
@@ -22,3 +35,6 @@
 - `/names` switches the names on and off, `/namesconfig` opens the settings.
 - Permissions, colours, distance, size and Discord logs in the settings panel. 15 languages.
 - Needs bxnde-bridge 0.24.0 or newer.
+
+### Files
+- Every file is new.
