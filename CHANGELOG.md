@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.2.2] - 2026-12-21
+
+### Changed
+- Smoother click animation: it always plays to the end, also when the window or the page changes, and pressed buttons come back softly.
+
+### Files
+- `CHANGELOG.md`, `fxmanifest.lua`
+- `web/*`
+
 ## [0.2.1] - 2026-12-20
 
 ### Fixed
